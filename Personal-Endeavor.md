@@ -278,7 +278,7 @@
 
             <tr>
               <td class="center-right-column"><p><strong>6</strong></p></td>
-              <td class="vertical-center"><p>600 крон или 5 тика</p></td>
+              <td class="vertical-center"><p>500 крон или 5 тика</p></td>
             </tr>
 
 </table>
